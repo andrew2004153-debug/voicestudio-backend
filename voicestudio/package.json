@@ -1,0 +1,31 @@
+{
+  "name": "voicestudio-ai-backend",
+  "version": "1.0.0",
+  "description": "VoiceStudio AI — Full voice platform backend for Google Flow",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.2",
+    "form-data": "^4.0.0",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0",
+    "fs-extra": "^11.2.0",
+    "openai": "^4.24.1",
+    "@google-cloud/text-to-speech": "^5.0.1",
+    "@google-cloud/speech": "^6.4.0",
+    "@google-cloud/translate": "^8.1.0",
+    "@google-cloud/storage": "^7.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
